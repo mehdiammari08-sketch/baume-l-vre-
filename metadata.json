@@ -1,0 +1,6 @@
+{
+  "name": "Cadence — Daily Habits & Focus",
+  "description": "Offline-first daily habit tracker, focus timer, and Google Play-ready Progressive Web App.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
